@@ -9,7 +9,7 @@ FixMyCity is a full-stack **MERN** web application where citizens report local c
 ## Live Demonstration Links
 
 - **Live Preview URL:** `https://ais-pre-4k2o5vvrvlxunm6eqxth44-332389829996.asia-northeast1.run.app`
-- **Public GitHub Repository:** `<paste-your-public-github-repo-url-here>`
+- **Public GitHub Repository:** `https://github.com/ruchipraveendas-lab/Fix_My_City`
 - **Sample Tracking IDs (pre-seeded on boot):** `FMC-2026-0001`, `FMC-2026-0002`, `FMC-2026-0003`, `FMC-2026-0004`
 
 ---
