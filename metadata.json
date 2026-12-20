@@ -1,0 +1,6 @@
+{
+  "name": "FixMyCity",
+  "description": "Public issue reporting and municipal resolution platform built on the MERN architecture.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
