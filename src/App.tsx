@@ -144,21 +144,6 @@ function AppShell() {
             >
               Admin Portal
             </button>
-            <button
-              type="button"
-              onClick={() => void handleDownloadZip()}
-              disabled={zipState === 'loading'}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-blue-700 text-white font-medium hover:bg-blue-800 disabled:opacity-60 whitespace-nowrap shrink-0 cursor-pointer transition-colors"
-            >
-              <Download className="w-3.5 h-3.5" />
-              {zipState === 'loading'
-                ? 'Preparing ZIP...'
-                : zipState === 'done'
-                  ? 'ZIP Downloaded'
-                  : zipState === 'error'
-                    ? 'Retry Download'
-                    : 'Download Source ZIP'}
-            </button>
           </nav>
         </div>
       </footer>
